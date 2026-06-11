@@ -16,4 +16,4 @@ python beam_calculator.py
 δ = (F × L³) / (48 × E × I)
 
 ## Made By
-Varsha R — Third Year Mechanical Engineering Student
+Varsha R — Fourth Year Mechanical Engineering Student
